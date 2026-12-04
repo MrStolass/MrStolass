@@ -46,11 +46,7 @@
 <div align="center">
   <table>
     <tr>
-      <td align="center"><img height="170em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MrStolass&layout=compact&langs_count=7&theme=tokyonight" /></td>
       <td align="center"><img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=MrStolass&theme=tokyonight" /></td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center"><img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MrStolass&show_icons=true&theme=tokyonight&count_private=true" /></td>
     </tr>
   </table>
 </div>
