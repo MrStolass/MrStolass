@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=1a1b26&section=header&text=MrStolass&fontSize=70&animation=fadeIn&fontColor=7aa2f7"/>
 
 <div align="center">
-  <img src="frame.gif" width="600" />
+  <img src="frame.gif" width="400" />
   
  <h3>🛡️ Cybersecurity Professional | Red & Blue Team Operations</h3>
   <p><i>"Diligence in the morning, security in the night."</i></p>
